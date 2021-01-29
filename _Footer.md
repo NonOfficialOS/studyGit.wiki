@@ -2,6 +2,6 @@
 
 ***
 
-*TipsOne* 
-*TipsTwo* 
+* *TipsOne* 
+* *TipsTwo* 
 ***

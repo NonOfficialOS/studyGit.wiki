@@ -1,1 +1,2 @@
-Welcome to the studyGit wiki!
+# Welcome to the studyGit wiki!
+# From Felix Sun's first wiki.
